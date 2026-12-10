@@ -1,0 +1,60 @@
+@charset "utf-8"; 
+
+/* 2026/11/26/16:58.53時点での 最新基本設定 */
+
+*
+{
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+}
+
+body
+{
+ background: rgb(11, 13, 15);
+ color: rgb(251, 253, 255);
+
+ font-family: "BIZ UDGothic", "MS Gothic", "Osaka-Mono", monospace;
+
+ font-weight: bold;
+ font-size: 16px
+}
+
+h1
+{
+ margin: 16px;
+}
+
+p
+{
+ font-weight: normal;
+ margin: 16px;
+}
+
+ul
+{
+ color: rgb(187, 189, 191);
+ list-style: square;
+ padding-left: 2em;
+}
+
+li
+{
+ margin-bottom: 4px;
+}
+
+a
+{
+ text-decoration: underline;
+ color: rgb(255, 255, 239);
+}
+
+a:visited
+{
+ color: rgb(255, 191, 0);
+}
+
+a:hover
+{
+ color: rgb(255, 239, 0);
+}
